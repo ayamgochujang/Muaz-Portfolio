@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Ahmad Muaz Salimi, a Computer Networks student at UTeM, or download his CV.">
+    <title>Contact | Muaz Portfolio</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="logo">muaz<span>.</span></a>
+            <button type="button" class="menu-toggle" id="menu-toggle"
+                    aria-label="Toggle navigation" aria-expanded="false"
+                    aria-controls="nav-links">&#9776;</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="page-heading">
+            <p class="subtitle">LET'S GET CONNECTED</p>
+            <h1>Get in Touch<span>.</span></h1>
+            <p>Open to academic collaboration, professional connections and learning opportunities.</p>
+        </section>
+
+        <section class="contact-grid">
+            <div class="contact-information">
+                <h2>Let's Connect</h2>
+                <p class="contact-description">
+                    Feel free to reach out for academic collaborations,
+                    professional opportunities or technology-related discussions.
+                    I welcome new connections and opportunities to learn.
+                </p>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    </div>
+                    <div class="contact-card-content">
+                        <h3>Email Address</h3>
+                        <p id="contact-email"><a href="mailto:ahmadmuaz1705@gmail.com">ahmadmuaz1705@gmail.com</a></p>
+                    </div>
+                    <button type="button" class="copy-btn" id="copy-email"
+                            aria-label="Copy email address" title="Copy email address">
+                        <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                    </button>
+                </div>
+                <p id="copy-feedback" class="copy-feedback" aria-live="polite"></p>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                    </div>
+                    <div class="contact-card-content">
+                        <h3>Phone / WhatsApp</h3>
+                        <p><a href="tel:+60196090655">+60 19-609 0655</a></p>
+                        <p><a href="https://wa.me/60196090655" target="_blank" rel="noopener noreferrer">Chat on WhatsApp &rarr;</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    </div>
+                    <div class="contact-card-content">
+                        <h3>Location</h3>
+                        <p>Melaka, Malaysia</p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                    </div>
+                    <div class="contact-card-content">
+                        <h3>University</h3>
+                        <p>Universiti Teknikal Malaysia Melaka (UTeM)</p>
+                    </div>
+                </div>
+
+                <div class="social-section">
+                    <h3>Find Me Online</h3>
+                    <div class="social-links">
+                        <a class="social-link" href="https://github.com/ayamgochujang"
+                           target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        </a>
+                        <a class="social-link" href="https://www.linkedin.com/in/muaz-salimi-867364434/"
+                           target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                        </a>
+                        <a class="social-link" href="https://www.instagram.com/mariomuaz/"
+                           target="_blank" rel="noopener noreferrer" aria-label="Instagram profile" title="Instagram">
+                            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a class="social-link" href="https://wa.me/60196090655"
+                           target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="WhatsApp">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+                <h2>Send a Message</h2>
+                <p class="form-description">
+                    Fill in the details below to prepare an email using
+                    your preferred email application.
+                </p>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="sender-name">Your Name <span>*</span></label>
+                        <input type="text" id="sender-name" name="name"
+                               placeholder="Enter your name" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sender-email">Email Address <span>*</span></label>
+                        <input type="email" id="sender-email" name="email"
+                               placeholder="Enter your email" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message-subject">Subject <span>*</span></label>
+                        <input type="text" id="message-subject" name="subject"
+                               placeholder="Enter message subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message-content">Message <span>*</span></label>
+                        <textarea id="message-content" name="message" rows="6"
+                                  placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary send-btn">
+                        <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                        Open Email App
+                    </button>
+                    <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+                </form>
+                <p class="form-note">
+                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                    This form opens your email application. Messages are not stored on this website.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="cv-card">
+                <div class="cv-icon">
+                    <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                </div>
+                <div class="cv-content">
+                    <h2>Curriculum Vitae</h2>
+                    <p>Download my CV for a concise overview of my academic background, technical skills and selected projects.</p>
+                </div>
+                <a href="assets/documents/Muaz-Salimi-CV.pdf"
+                   download="Muaz-Salimi-CV.pdf" class="btn btn-primary cv-btn">
+                    <i class="fa-solid fa-download" aria-hidden="true"></i>
+                    Download CV (PDF)
+                </a>
+            </div>
+        </section>
+
+        <div class="page-navigation">
+            <a href="skills.html" class="btn btn-outline">&larr; Skills</a>
+            <a href="index.html" class="btn btn-primary">Back to Home &rarr;</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Ahmad Muaz Salimi.</p>
+        <p>Designed and developed by Muaz.</p>
+    </footer>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

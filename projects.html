@@ -1,0 +1,651 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects | Muaz Portfolio</title>
+
+    <meta name="description"
+          content="Academic software development, computer networking and UI/UX projects by Ahmad Muaz Salimi.">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                muaz<span>.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                &#9776;
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="education.html">Education</a></li>
+
+                <li>
+                    <a href="projects.html"
+                       class="active"
+                       aria-current="page">
+                        Projects
+                    </a>
+                </li>
+
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main class="container portfolio-projects">
+
+        <!-- Page Heading -->
+        <section class="page-heading">
+
+            <p class="subtitle">MY WORK &amp; CREATIONS</p>
+
+            <h1>Selected Projects<span>.</span></h1>
+
+            <p>
+                A collection of my academic projects,
+                technical achievements and practical experiences
+                in software development, computer networking
+                and interface design.
+            </p>
+
+        </section>
+
+        <!-- Project Statistics -->
+        <section class="project-overview">
+
+            <div class="project-stat">
+                <i class="fa-solid fa-folder-open"></i>
+                <strong>05</strong>
+                <span>Featured Projects</span>
+            </div>
+
+            <div class="project-stat">
+                <i class="fa-solid fa-layer-group"></i>
+                <strong>03</strong>
+                <span>Project Categories</span>
+            </div>
+
+            <div class="project-stat">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <strong>UTeM</strong>
+                <span>Academic Portfolio</span>
+            </div>
+
+        </section>
+
+        <!-- Projects Section -->
+        <section class="content-section">
+
+            <div class="section-heading">
+                <h2>Explore My Work</h2>
+                <p>Browse projects according to their category.</p>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="project-filters"
+                 role="group"
+                 aria-label="Filter projects">
+
+                <button type="button"
+                        class="portfolio-filter active"
+                        data-filter="all"
+                        aria-pressed="true">
+                    All Projects
+                </button>
+
+                <button type="button"
+                        class="portfolio-filter"
+                        data-filter="development"
+                        aria-pressed="false">
+
+                    <i class="fa-solid fa-code"
+                       aria-hidden="true"></i>
+                    Development
+
+                </button>
+
+                <button type="button"
+                        class="portfolio-filter"
+                        data-filter="networking"
+                        aria-pressed="false">
+
+                    <i class="fa-solid fa-network-wired"
+                       aria-hidden="true"></i>
+                    Networking
+
+                </button>
+
+                <button type="button"
+                        class="portfolio-filter"
+                        data-filter="design"
+                        aria-pressed="false">
+
+                    <i class="fa-solid fa-pen-ruler"
+                       aria-hidden="true"></i>
+                    UI/UX Design
+
+                </button>
+
+            </div>
+
+            <p class="project-count"
+               id="portfolio-project-count"
+               aria-live="polite">
+                Showing 5 projects
+            </p>
+
+            <div class="projects-grid">
+
+                <!-- PROJECT 1: UTEM SPORTHUB -->
+                <article class="project-card"
+                         data-category="development">
+
+                    <div class="project-image">
+
+                        <div class="project-placeholder">
+                            <i class="fa-solid fa-code"></i>
+                            <span>UTeM SportHub</span>
+                        </div>
+
+                        <img src="assets/images/projects/sporthub.jpg"
+                             alt="UTeM SportHub application interface"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-category">
+                            Software Development
+                        </p>
+
+                        <h3>UTeM SportHub</h3>
+
+                        <p class="project-description">
+                            An academic Java application developed
+                            as part of an Object-Oriented Programming
+                            group project, focusing on software design,
+                            graphical interfaces and practical
+                            application development.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>OOP</span>
+                            <span>GUI</span>
+                            <span>GitHub</span>
+                        </div>
+
+                        <details class="project-details">
+
+                            <summary>View Project Details</summary>
+
+                            <div class="project-detail-content">
+
+                                <h4>Project Overview</h4>
+
+                                <p>
+                                    UTeM SportHub is an academic
+                                    application that applies
+                                    object-oriented programming
+                                    concepts within a sports-related
+                                    system.
+                                </p>
+
+                                <h4>Technical Concepts</h4>
+
+                                <ul>
+                                    <li>Object-Oriented Programming</li>
+                                    <li>Classes and objects</li>
+                                    <li>Graphical user interface</li>
+                                    <li>Event-driven programming</li>
+                                    <li>Git version control</li>
+                                </ul>
+
+                                <h4>Learning Outcomes</h4>
+
+                                <p>
+                                    Strengthened my understanding
+                                    of Java programming, software
+                                    organisation and collaborative
+                                    application development.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+                        <a href="https://github.com/ayamgochujang/UTeMSportHub"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-outline project-link">
+
+                            <i class="fa-brands fa-github"></i>
+                            View on GitHub
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 2: LSOMS -->
+                <article class="project-card"
+                         data-category="development">
+
+                    <div class="project-image">
+
+                        <div class="project-placeholder">
+                            <i class="fa-solid fa-database"></i>
+                            <span>LSOMS</span>
+                        </div>
+
+                        <img src="assets/images/projects/lsoms.jpg"
+                             alt="Laundry Service Order Management System"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-category">
+                            Software Development
+                        </p>
+
+                        <h3>
+                            Laundry Service Order Management System
+                        </h3>
+
+                        <p class="project-description">
+                            A C++ console-based application
+                            integrated with MySQL to support
+                            customer management, staff administration,
+                            service pricing and financial reporting
+                            for laundry businesses.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>C++</span>
+                            <span>MySQL</span>
+                            <span>CMake</span>
+                            <span>OpenSSL</span>
+                        </div>
+
+                        <details class="project-details">
+
+                            <summary>View Project Details</summary>
+
+                            <div class="project-detail-content">
+
+                                <h4>Project Overview</h4>
+
+                                <p>
+                                    Developed as an academic
+                                    software project to digitise
+                                    selected laundry business
+                                    management processes.
+                                </p>
+
+                                <h4>Implemented Features</h4>
+
+                                <ul>
+                                    <li>Customer registration and login</li>
+                                    <li>Admin and staff authentication</li>
+                                    <li>Role-based dashboards</li>
+                                    <li>Staff management</li>
+                                    <li>Service rate management</li>
+                                    <li>Daily and monthly financial reports</li>
+                                    <li>PBKDF2 password hashing</li>
+                                    <li>MySQL database integration</li>
+                                </ul>
+
+                                <h4>Learning Outcomes</h4>
+
+                                <p>
+                                    Gained practical experience
+                                    in relational databases,
+                                    SQL queries, authentication,
+                                    database connectivity and
+                                    modular C++ development.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 3: GNS3 -->
+                <article class="project-card"
+                         data-category="networking">
+
+                    <div class="project-image">
+
+                        <div class="project-placeholder">
+                            <i class="fa-solid fa-network-wired"></i>
+                            <span>Enterprise Networking</span>
+                        </div>
+
+                        <img src="assets/images/projects/gns3.jpg"
+                             alt="Enterprise network topology in GNS3"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-category">
+                            Computer Networking
+                        </p>
+
+                        <h3>Enterprise Network Infrastructure</h3>
+
+                        <p class="project-description">
+                            An academic group project involving
+                            the design and configuration of
+                            a virtual enterprise network using
+                            GNS3 and Cisco networking devices.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>GNS3</span>
+                            <span>Cisco IOS</span>
+                            <span>VirtualBox</span>
+                            <span>VLAN</span>
+                        </div>
+
+                        <details class="project-details">
+
+                            <summary>View Project Details</summary>
+
+                            <div class="project-detail-content">
+
+                                <h4>Project Overview</h4>
+
+                                <p>
+                                    A networking simulation project
+                                    applying enterprise network
+                                    design concepts through virtual
+                                    routers, switches and end devices.
+                                </p>
+
+                                <h4>Technical Scope</h4>
+
+                                <ul>
+                                    <li>Network topology design</li>
+                                    <li>IPv4 addressing and subnetting</li>
+                                    <li>VLAN segmentation</li>
+                                    <li>Trunk configuration</li>
+                                    <li>Inter-VLAN routing</li>
+                                    <li>Switch port security</li>
+                                    <li>Network connectivity testing</li>
+                                </ul>
+
+                                <h4>My Contributions</h4>
+
+                                <p>
+                                    Contributed to network
+                                    configuration, IP address
+                                    allocation, troubleshooting
+                                    and group task coordination.
+                                </p>
+
+                                <h4>Learning Outcomes</h4>
+
+                                <p>
+                                    Developed practical skills in
+                                    Cisco IOS configuration,
+                                    network virtualisation and
+                                    systematic troubleshooting.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 4: PACKET TRACER -->
+                <article class="project-card"
+                         data-category="networking">
+
+                    <div class="project-image">
+
+                        <div class="project-placeholder">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>Network Configuration</span>
+                        </div>
+
+                        <img src="assets/images/projects/packet-tracer.jpg"
+                             alt="Cisco Packet Tracer network topology"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-category">
+                            Computer Networking
+                        </p>
+
+                        <h3>Network Configuration &amp; Security</h3>
+
+                        <p class="project-description">
+                            A collection of practical networking
+                            laboratory exercises focusing on
+                            network switching, segmentation,
+                            redundancy and Layer 2 security.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Packet Tracer</span>
+                            <span>STP</span>
+                            <span>EtherChannel</span>
+                            <span>Port Security</span>
+                        </div>
+
+                        <details class="project-details">
+
+                            <summary>View Project Details</summary>
+
+                            <div class="project-detail-content">
+
+                                <h4>Project Overview</h4>
+
+                                <p>
+                                    Completed practical networking
+                                    exercises using Cisco Packet
+                                    Tracer to strengthen my
+                                    understanding of LAN technologies.
+                                </p>
+
+                                <h4>Technical Scope</h4>
+
+                                <ul>
+                                    <li>VLAN and access ports</li>
+                                    <li>Trunk configuration</li>
+                                    <li>Spanning Tree Protocol</li>
+                                    <li>EtherChannel configuration</li>
+                                    <li>Switch port security</li>
+                                    <li>Network verification commands</li>
+                                </ul>
+
+                                <h4>Learning Outcomes</h4>
+
+                                <p>
+                                    Improved my understanding of
+                                    network reliability, Layer 2
+                                    security, switching behaviour
+                                    and network troubleshooting.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJECT 5: PERSONAL PORTFOLIO -->
+                <article class="project-card"
+                         data-category="design">
+
+                    <div class="project-image">
+
+                        <div class="project-placeholder">
+                            <i class="fa-solid fa-display"></i>
+                            <span>Digital Portfolio</span>
+                        </div>
+
+                        <img src="assets/images/projects/portfolio.jpg"
+                             alt="Personal digital portfolio interface"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-category">
+                            UI/UX Design
+                        </p>
+
+                        <h3>Personal Digital Portfolio</h3>
+
+                        <p class="project-description">
+                            A responsive high-fidelity personal
+                            portfolio developed for my
+                            Human-Computer Interaction course,
+                            showcasing my academic background,
+                            technical skills and projects.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>HCI</span>
+                        </div>
+
+                        <details class="project-details">
+
+                            <summary>View Project Details</summary>
+
+                            <div class="project-detail-content">
+
+                                <h4>Project Overview</h4>
+
+                                <p>
+                                    An individual academic project
+                                    that applies interface design
+                                    principles to create a
+                                    professional digital portfolio.
+                                </p>
+
+                                <h4>Design Features</h4>
+
+                                <ul>
+                                    <li>Multi-page website structure</li>
+                                    <li>Responsive user interface</li>
+                                    <li>Dark and light mode</li>
+                                    <li>Interactive project filtering</li>
+                                    <li>Scroll reveal animation</li>
+                                    <li>Reading progress indicator</li>
+                                    <li>Back-to-top navigation</li>
+                                    <li>Accessible interface components</li>
+                                </ul>
+
+                                <h4>Learning Outcomes</h4>
+
+                                <p>
+                                    Developed practical knowledge
+                                    of front-end development,
+                                    visual hierarchy, usability,
+                                    information organisation and
+                                    interaction design.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+                        <a href="index.html"
+                           class="btn btn-outline project-link">
+
+                            Explore Portfolio &rarr;
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Page Navigation -->
+        <div class="page-navigation">
+
+            <a href="education.html" class="btn btn-outline">
+                &larr; Education
+            </a>
+
+            <a href="skills.html" class="btn btn-primary">
+                Skills &rarr;
+            </a>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+
+        <p>&copy; 2026 Ahmad Muaz Salimi.</p>
+
+        <p>Designed and developed by Muaz.</p>
+
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
